@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Doctors | Stackly</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="dashboard-body">
+<div class="dash-wrapper">
+<aside class="dash-sidebar" id="dashSidebar">
+<div class="dash-sidebar-header">
+<a class="logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Close dashboard menu" class="dash-sidebar-close" id="sidebarClose">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<nav class="dash-sidebar-nav">
+<ul>
+<li><a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+<li><a href="appointments.html"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+<li><a href="recent-activity.html"><i class="fas fa-file-medical"></i> Recent Activity</a></li>
+<li><a class="active" href="my-doctors.html"><i class="fas fa-prescription-bottle"></i> My Doctors</a></li>
+<li><a href="health-metrics.html"><i class="fas fa-user-circle"></i> Health Metrics</a></li>
+</ul>
+</nav>
+<div class="dash-sidebar-footer">
+<a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</div>
+</aside>
+<div class="dash-overlay" id="dashOverlay"></div>
+<div class="dash-main">
+<nav class="navbar dashboard-navbar">
+<div class="container dashboard-nav-container">
+<a class="dash-nav-logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Open dashboard menu" class="dash-toggle" id="sidebarToggle">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+<section class="dash-section">
+<div class="container">
+<div class="dash-welcome">
+<div>
+<h1>My Doctors</h1>
+<p>Your healthcare team at Stackly</p>
+</div>
+</div>
+<div class="dash-stats">
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-user-md"></i>
+</div>
+<div>
+<h3>4</h3>
+<p>Active Doctors</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-star"></i>
+</div>
+<div>
+<h3>4.9</h3>
+<p>Avg. Rating</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-calendar-check"></i>
+</div>
+<div>
+<h3>12</h3>
+<p>Visits This Year</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(111,66,193,0.1);color:#6f42c1;">
+<i class="fas fa-phone-alt"></i>
+</div>
+<div>
+<h3>24/7</h3>
+<p>Support Available</p>
+</div>
+</div>
+</div>
+<div class="dash-grid doctors-grid">
+<div class="dash-card">
+<div style="display:flex;align-items:center;gap:20px;margin-bottom:15px;">
+<img alt="Dr. Chen" src="images/testimonial-sarah.webp" style="width:80px;height:80px;border-radius:50%;object-fit:cover;"/>
+<div>
+<h3 style="font-size:1.1rem;color:var(--primary);">Dr. Sarah Chen</h3>
+<span style="font-size:0.85rem;color:var(--accent);font-weight:500;">Robotic Surgeon</span>
+<div style="margin-top:5px;font-size:0.8rem;color:var(--text-light);">
+<i class="fas fa-star" style="color:#ffc107;"></i> 4.9 • 15+ years
+                </div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;color:var(--text-light);">
+<span><i class="fas fa-envelope" style="width:20px;color:var(--accent);"></i> sarah.chen@stackly.health</span>
+<span><i class="fas fa-phone" style="width:20px;color:var(--accent);"></i> +1 (555) 123-4567</span>
+<span><i class="fas fa-map-marker-alt" style="width:20px;color:var(--accent);"></i> Suite 300, Medical Tower A</span>
+</div>
+<div style="margin-top:15px;display:flex;gap:10px;">
+<a class="btn btn-primary" href="404.html" style="padding:8px 18px;font-size:0.8rem;"><i class="fas fa-calendar-alt"></i> Book</a>
+<a class="btn btn-outline" href="404.html" style="padding:8px 18px;font-size:0.8rem;color:var(--primary);border-color:var(--primary);"><i class="fas fa-comment"></i> Message</a>
+</div>
+</div>
+<div class="dash-card">
+<div style="display:flex;align-items:center;gap:20px;margin-bottom:15px;">
+<img alt="Dr. Wright" src="images/testimonial-james.webp" style="width:80px;height:80px;border-radius:50%;object-fit:cover;"/>
+<div>
+<h3 style="font-size:1.1rem;color:var(--primary);">Dr. James Wright</h3>
+<span style="font-size:0.85rem;color:var(--accent);font-weight:500;">AI Diagnostic Specialist</span>
+<div style="margin-top:5px;font-size:0.8rem;color:var(--text-light);">
+<i class="fas fa-star" style="color:#ffc107;"></i> 4.8 • 12+ years
+                </div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;color:var(--text-light);">
+<span><i class="fas fa-envelope" style="width:20px;color:var(--accent);"></i> james.wright@stackly.health</span>
+<span><i class="fas fa-phone" style="width:20px;color:var(--accent);"></i> +1 (555) 234-5678</span>
+<span><i class="fas fa-map-marker-alt" style="width:20px;color:var(--accent);"></i> Lab B, Diagnostics Wing</span>
+</div>
+<div style="margin-top:15px;display:flex;gap:10px;">
+<a class="btn btn-primary" href="404.html" style="padding:8px 18px;font-size:0.8rem;"><i class="fas fa-calendar-alt"></i> Book</a>
+<a class="btn btn-outline" href="404.html" style="padding:8px 18px;font-size:0.8rem;color:var(--primary);border-color:var(--primary);"><i class="fas fa-comment"></i> Message</a>
+</div>
+</div>
+<div class="dash-card">
+<div style="display:flex;align-items:center;gap:20px;margin-bottom:15px;">
+<img alt="Dr. Lopez" src="images/testimonial-maria.webp" style="width:80px;height:80px;border-radius:50%;object-fit:cover;"/>
+<div>
+<h3 style="font-size:1.1rem;color:var(--primary);">Dr. Maria Lopez</h3>
+<span style="font-size:0.85rem;color:var(--accent);font-weight:500;">Rehabilitation Specialist</span>
+<div style="margin-top:5px;font-size:0.8rem;color:var(--text-light);">
+<i class="fas fa-star" style="color:#ffc107;"></i> 4.9 • 10+ years
+                </div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;color:var(--text-light);">
+<span><i class="fas fa-envelope" style="width:20px;color:var(--accent);"></i> maria.lopez@stackly.health</span>
+<span><i class="fas fa-phone" style="width:20px;color:var(--accent);"></i> +1 (555) 345-6789</span>
+<span><i class="fas fa-map-marker-alt" style="width:20px;color:var(--accent);"></i> Rehab Center, Floor 2</span>
+</div>
+<div style="margin-top:15px;display:flex;gap:10px;">
+<a class="btn btn-primary" href="404.html" style="padding:8px 18px;font-size:0.8rem;"><i class="fas fa-calendar-alt"></i> Book</a>
+<a class="btn btn-outline" href="404.html" style="padding:8px 18px;font-size:0.8rem;color:var(--primary);border-color:var(--primary);"><i class="fas fa-comment"></i> Message</a>
+</div>
+</div>
+<div class="dash-card">
+<div style="display:flex;align-items:center;gap:20px;margin-bottom:15px;">
+<img alt="Dr. Kim" src="images/testimonial-sarah.webp" style="width:80px;height:80px;border-radius:50%;object-fit:cover;"/>
+<div>
+<h3 style="font-size:1.1rem;color:var(--primary);">Dr. Robert Kim</h3>
+<span style="font-size:0.85rem;color:var(--accent);font-weight:500;">Cardiologist</span>
+<div style="margin-top:5px;font-size:0.8rem;color:var(--text-light);">
+<i class="fas fa-star" style="color:#ffc107;"></i> 4.7 • 18+ years
+                </div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;font-size:0.85rem;color:var(--text-light);">
+<span><i class="fas fa-envelope" style="width:20px;color:var(--accent);"></i> robert.kim@stackly.health</span>
+<span><i class="fas fa-phone" style="width:20px;color:var(--accent);"></i> +1 (555) 456-7890</span>
+<span><i class="fas fa-map-marker-alt" style="width:20px;color:var(--accent);"></i> Cardiology Dept, Tower B</span>
+</div>
+<div style="margin-top:15px;display:flex;gap:10px;">
+<a class="btn btn-primary" href="404.html" style="padding:8px 18px;font-size:0.8rem;"><i class="fas fa-calendar-alt"></i> Book</a>
+<a class="btn btn-outline" href="404.html" style="padding:8px 18px;font-size:0.8rem;color:var(--primary);border-color:var(--primary);"><i class="fas fa-comment"></i> Message</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

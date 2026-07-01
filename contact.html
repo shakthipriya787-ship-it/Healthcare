@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Robotics in Healthcare</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="images/stackly logo.webp" alt="Stackly Logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="applications.html">Applications</a></li>
+      <li><a href="technology.html">Technology</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="signup.html" class="btn btn-outline" style="padding:8px 20px;font-size:0.85rem;margin-right:8px;"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+      <li><a href="login.html" class="btn btn-primary" style="padding:8px 20px;font-size:0.85rem;"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== SECTION 1: PAGE HERO ===== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Get In Touch</h1>
+    <p>Have questions about our robotic healthcare solutions? We'd love to hear from you.</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 2: CONTACT FORM + INFO ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Contact Us</h2>
+      <p>Reach out to our team for inquiries, partnerships, or support.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form fade-in">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            <div class="field-error" id="contactNameError"></div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            <div class="field-error" id="contactEmailError"></div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">Select a topic</option>
+              <option value="general">General Inquiry</option>
+              <option value="partnership">Partnership Opportunity</option>
+              <option value="support">Technical Support</option>
+              <option value="demo">Request a Demo</option>
+              <option value="careers">Careers</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+      <div class="contact-info fade-in">
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Our Location</h4>
+            <p>123 HealthTech Avenue, Building 4<br>Silicon Valley, CA 94025</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <h4>Phone Number</h4>
+            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email Address</h4>
+            <p>info@Stackly.com<br>support@Stackly.com</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: MAP ===== -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Find Us</h2>
+      <p>Visit our headquarters or find a Stackly center near you.</p>
+    </div>
+    <div class="map-container fade-in">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.332539300982!2d-122.01119708469476!3d37.33452984560267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb59127ce0787%3A0x18e1c3ce7af1259d!2sSilicon%20Valley%2C%20CA!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: FAQ ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers to common questions about our robotic healthcare solutions.</p>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item fade-in">
+        <h4>What types of robots does Stackly offer? <i class="fas fa-chevron-down"></i></h4>
+        <p>We offer a comprehensive range including surgical assistance robots, rehabilitation exoskeletons, AI diagnostic systems, and assistive care robots for hospitals and home use.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Are your robots FDA approved? <i class="fas fa-chevron-down"></i></h4>
+        <p>Yes, all our medical robots are FDA-cleared and CE-marked. We comply with ISO 13485 and undergo rigorous clinical testing before deployment.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>How long does it take to train staff? <i class="fas fa-chevron-down"></i></h4>
+        <p>Our training programs are designed for rapid adoption. Most surgeons become proficient within 2-4 weeks, with full certification achieved in 3 months.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Can your robots integrate with existing hospital systems? <i class="fas fa-chevron-down"></i></h4>
+        <p>Absolutely. Our systems integrate seamlessly with major EHR platforms (Epic, Cerner, Meditech) and existing hospital infrastructure through HL7/FHIR standards.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>What is the cost of a robotic system? <i class="fas fa-chevron-down"></i></h4>
+        <p>Pricing varies by configuration and scale. We offer flexible leasing, financing, and pay-per-procedure models. Contact our sales team for a customized quote.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Do you provide ongoing technical support? <i class="fas fa-chevron-down"></i></h4>
+        <p>Yes, we provide 24/7 technical support, remote monitoring, predictive maintenance, and regular software updates for all our robotic systems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="Stackly Logo">
+        </a>
+        <p>Advancing healthcare through robotics and artificial intelligence. We are dedicated to transforming medicine for a better tomorrow.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Applications</h4>
+        <ul>
+          <li><a href="applications.html">Surgical Robots</a></li>
+          <li><a href="applications.html">Rehabilitation</a></li>
+          <li><a href="applications.html">Diagnostics</a></li>
+          <li><a href="applications.html">Assistive Robots</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> 123 HealthTech Ave, Silicon Valley, CA</li>
+          <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fas fa-envelope"></i> info@Stackly.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly. All rights reserved. | Advancing Healthcare Through Robotics.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

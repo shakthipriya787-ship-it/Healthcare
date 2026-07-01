@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Health Metrics | Stackly</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="dashboard-body">
+<div class="dash-wrapper">
+<aside class="dash-sidebar" id="dashSidebar">
+<div class="dash-sidebar-header">
+<a class="logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Close dashboard menu" class="dash-sidebar-close" id="sidebarClose">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<nav class="dash-sidebar-nav">
+<ul>
+<li><a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+<li><a href="appointments.html"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+<li><a href="recent-activity.html"><i class="fas fa-file-medical"></i> Recent Activity</a></li>
+<li><a href="my-doctors.html"><i class="fas fa-prescription-bottle"></i> My Doctors</a></li>
+<li><a class="active" href="health-metrics.html"><i class="fas fa-user-circle"></i> Health Metrics</a></li>
+</ul>
+</nav>
+<div class="dash-sidebar-footer">
+<a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</div>
+</aside>
+<div class="dash-overlay" id="dashOverlay"></div>
+<div class="dash-main">
+<nav class="navbar dashboard-navbar">
+<div class="container dashboard-nav-container">
+<a class="dash-nav-logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Open dashboard menu" class="dash-toggle" id="sidebarToggle">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+<section class="dash-section">
+<div class="container">
+<div class="dash-welcome">
+<div>
+<h1>Health Metrics</h1>
+<p>Track your vital signs and health statistics</p>
+</div>
+</div>
+<div class="dash-stats">
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-heart"></i>
+</div>
+<div>
+<h3>72</h3>
+<p>Heart Rate (bpm)</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-tint"></i>
+</div>
+<div>
+<h3>120/80</h3>
+<p>Blood Pressure</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-lungs"></i>
+</div>
+<div>
+<h3>98%</h3>
+<p>Oxygen Level</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(111,66,193,0.1);color:#6f42c1;">
+<i class="fas fa-weight"></i>
+</div>
+<div>
+<h3>165 lbs</h3>
+<p>Weight</p>
+</div>
+</div>
+</div>
+<div class="dash-grid">
+<div class="dash-card">
+<div class="dash-card-header">
+<h3><i class="fas fa-chart-line"></i> Vitals Overview</h3>
+</div>
+<div class="dash-metrics">
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Heart Rate</span>
+<strong>72 bpm</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:72%;background:var(--accent);"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Blood Pressure (Systolic)</span>
+<strong>120 mmHg</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:80%;background:#28a745;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Blood Pressure (Diastolic)</span>
+<strong>80 mmHg</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:75%;background:#28a745;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Oxygen Saturation</span>
+<strong>98%</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:98%;background:#6f42c1;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Body Temperature</span>
+<strong>98.6°F</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:70%;background:#ffc107;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Blood Glucose</span>
+<strong>95 mg/dL</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:55%;background:#fd7e14;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>BMI</span>
+<strong>22.4</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:65%;background:#0d6efd;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="dash-card">
+<div class="dash-card-header">
+<h3><i class="fas fa-walking"></i> Activity &amp; Lifestyle</h3>
+</div>
+<div class="dash-metrics">
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Daily Steps</span>
+<strong>6,420 / 10,000</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:64%;background:#ffc107;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Calories Burned</span>
+<strong>1,850 kcal</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:62%;background:#fd7e14;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Active Minutes</span>
+<strong>42 / 60 min</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:70%;background:var(--accent);"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Sleep Duration</span>
+<strong>7.5 hrs</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:83%;background:#6f42c1;"></div>
+</div>
+</div>
+<div class="dash-metric-item">
+<div class="dash-metric-info">
+<span>Water Intake</span>
+<strong>5 / 8 glasses</strong>
+</div>
+<div class="dash-metric-bar">
+<div class="dash-metric-fill" style="width:62%;background:#0d6efd;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="dash-card">
+<div class="dash-card-header">
+<h3><i class="fas fa-history"></i> Metric History (Last 7 Days)</h3>
+</div>
+<div class="dash-table-wrapper">
+<table class="dash-table">
+<thead>
+<tr>
+<th>Date</th>
+<th>Heart Rate</th>
+<th>Blood Pressure</th>
+<th>Oxygen</th>
+<th>Weight</th>
+<th>Steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jun 30, 2026</td>
+<td>72 bpm</td>
+<td>120/80</td>
+<td>98%</td>
+<td>165 lbs</td>
+<td>6,420</td>
+</tr>
+<tr>
+<td>Jun 29, 2026</td>
+<td>74 bpm</td>
+<td>118/78</td>
+<td>97%</td>
+<td>165 lbs</td>
+<td>5,830</td>
+</tr>
+<tr>
+<td>Jun 28, 2026</td>
+<td>70 bpm</td>
+<td>122/82</td>
+<td>98%</td>
+<td>164 lbs</td>
+<td>7,100</td>
+</tr>
+<tr>
+<td>Jun 27, 2026</td>
+<td>73 bpm</td>
+<td>119/79</td>
+<td>98%</td>
+<td>165 lbs</td>
+<td>4,950</td>
+</tr>
+<tr>
+<td>Jun 26, 2026</td>
+<td>71 bpm</td>
+<td>121/81</td>
+<td>97%</td>
+<td>165 lbs</td>
+<td>8,200</td>
+</tr>
+<tr>
+<td>Jun 25, 2026</td>
+<td>75 bpm</td>
+<td>125/85</td>
+<td>97%</td>
+<td>166 lbs</td>
+<td>3,400</td>
+</tr>
+<tr>
+<td>Jun 24, 2026</td>
+<td>72 bpm</td>
+<td>120/80</td>
+<td>98%</td>
+<td>165 lbs</td>
+<td>5,600</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

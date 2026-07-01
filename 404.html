@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found | Robotics in Healthcare</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="images/stackly logo.webp" alt="Stackly Logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="applications.html">Applications</a></li>
+      <li><a href="technology.html">Technology</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="signup.html" class="btn btn-outline" style="padding:8px 20px;font-size:0.85rem;margin-right:8px;"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+      <li><a href="login.html" class="btn btn-primary" style="padding:8px 20px;font-size:0.85rem;"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== 404 SECTION ===== -->
+<section class="section" style="min-height: 80vh; display: flex; align-items: center; text-align: center; padding-top: 100px;">
+  <div class="container">
+    <div style="font-size: 8rem; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 20px;">404</div>
+    <h1 style="font-size: 2rem; margin-bottom: 15px; color: var(--primary);">Page Not Found</h1>
+    <p style="font-size: 1.1rem; color: var(--text-light); max-width: 500px; margin: 0 auto 30px;">The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+    <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
+      <a href="index.html" class="btn btn-primary">
+        <i class="fas fa-home"></i> Back to Home
+      </a>
+      <button onclick="window.history.back()" class="btn btn-primary">
+        <i class="fas fa-arrow-left"></i> Go Back
+      </button>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

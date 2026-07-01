@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Appointments | Stackly</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="dashboard-body">
+<div class="dash-wrapper">
+<aside class="dash-sidebar" id="dashSidebar">
+<div class="dash-sidebar-header">
+<a class="logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Close dashboard menu" class="dash-sidebar-close" id="sidebarClose">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<nav class="dash-sidebar-nav">
+<ul>
+<li><a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+<li><a class="active" href="appointments.html"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+<li><a href="recent-activity.html"><i class="fas fa-file-medical"></i> Recent Activity</a></li>
+<li><a href="my-doctors.html"><i class="fas fa-prescription-bottle"></i> My Doctors</a></li>
+<li><a href="health-metrics.html"><i class="fas fa-user-circle"></i> Health Metrics</a></li>
+</ul>
+</nav>
+<div class="dash-sidebar-footer">
+<a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</div>
+</aside>
+<div class="dash-overlay" id="dashOverlay"></div>
+<div class="dash-main">
+<nav class="navbar dashboard-navbar">
+<div class="container dashboard-nav-container">
+<a class="dash-nav-logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Open dashboard menu" class="dash-toggle" id="sidebarToggle">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+<section class="dash-section">
+<div class="container">
+<div class="dash-welcome">
+<div>
+<h1>My Appointments</h1>
+<p>Manage and track all your medical appointments</p>
+</div>
+<a class="btn btn-primary" href="404.html" style="padding:10px 24px;font-size:0.85rem;"><i class="fas fa-plus"></i> Book New</a>
+</div>
+<div class="dash-stats">
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-calendar-check"></i>
+</div>
+<div>
+<h3>4</h3>
+<p>Upcoming</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-check-circle"></i>
+</div>
+<div>
+<h3>18</h3>
+<p>Completed</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-clock"></i>
+</div>
+<div>
+<h3>2</h3>
+<p>Pending</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(108,117,125,0.1);color:#6c757d;">
+<i class="fas fa-times-circle"></i>
+</div>
+<div>
+<h3>1</h3>
+<p>Cancelled</p>
+</div>
+</div>
+</div>
+<div class="dash-card" style="margin-bottom:25px;">
+<div class="dash-card-header">
+<h3><i class="fas fa-filter"></i> Filter Appointments</h3>
+</div>
+<div style="display:flex;gap:15px;flex-wrap:wrap;">
+<select style="padding:10px 16px;border:2px solid #e0e0e0;border-radius:8px;font-family:'Poppins',sans-serif;font-size:0.9rem;outline:none;min-width:160px;">
+<option>All Status</option>
+<option>Confirmed</option>
+<option>Pending</option>
+<option>Rescheduled</option>
+<option>Cancelled</option>
+</select>
+<select style="padding:10px 16px;border:2px solid #e0e0e0;border-radius:8px;font-family:'Poppins',sans-serif;font-size:0.9rem;outline:none;min-width:160px;">
+<option>All Doctors</option>
+<option>Dr. Sarah Chen</option>
+<option>Dr. James Wright</option>
+<option>Dr. Maria Lopez</option>
+<option>Dr. Robert Kim</option>
+</select>
+<select style="padding:10px 16px;border:2px solid #e0e0e0;border-radius:8px;font-family:'Poppins',sans-serif;font-size:0.9rem;outline:none;min-width:160px;">
+<option>All Departments</option>
+<option>Robotic Surgery</option>
+<option>AI Diagnostics</option>
+<option>Rehabilitation</option>
+<option>Cardiology</option>
+</select>
+<a class="btn btn-primary" href="404.html" style="padding:10px 24px;font-size:0.85rem;"><i class="fas fa-search"></i> Apply</a>
+</div>
+</div>
+<div class="dash-card">
+<div class="dash-card-header">
+<h3><i class="fas fa-list"></i> All Appointments</h3>
+</div>
+<div class="dash-table-wrapper">
+<table class="dash-table">
+<thead>
+<tr>
+<th>Date &amp; Time</th>
+<th>Doctor</th>
+<th>Department</th>
+<th>Type</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jul 15, 2026 - 10:00 AM</td>
+<td>Dr. Sarah Chen</td>
+<td>Robotic Surgery</td>
+<td>Follow-up</td>
+<td><span class="dash-badge dash-badge-primary">Confirmed</span></td>
+<td><button class="dash-btn-sm" title="Reschedule"><i class="fas fa-calendar-alt"></i></button></td>
+</tr>
+<tr>
+<td>Jul 22, 2026 - 2:30 PM</td>
+<td>Dr. James Wright</td>
+<td>AI Diagnostics</td>
+<td>Consultation</td>
+<td><span class="dash-badge dash-badge-warning">Pending</span></td>
+<td><button class="dash-btn-sm" title="Reschedule"><i class="fas fa-calendar-alt"></i></button></td>
+</tr>
+<tr>
+<td>Aug 5, 2026 - 9:00 AM</td>
+<td>Dr. Maria Lopez</td>
+<td>Rehabilitation</td>
+<td>Therapy</td>
+<td><span class="dash-badge dash-badge-primary">Confirmed</span></td>
+<td><button class="dash-btn-sm" title="Reschedule"><i class="fas fa-calendar-alt"></i></button></td>
+</tr>
+<tr>
+<td>Aug 12, 2026 - 11:15 AM</td>
+<td>Dr. Robert Kim</td>
+<td>Cardiology</td>
+<td>Checkup</td>
+<td><span class="dash-badge dash-badge-secondary">Rescheduled</span></td>
+<td><button class="dash-btn-sm" title="Reschedule"><i class="fas fa-calendar-alt"></i></button></td>
+</tr>
+<tr>
+<td>Jun 28, 2026 - 3:00 PM</td>
+<td>Dr. Sarah Chen</td>
+<td>Robotic Surgery</td>
+<td>Surgery Prep</td>
+<td><span class="dash-badge dash-badge-success">Completed</span></td>
+<td><button class="dash-btn-sm" title="View Details"><i class="fas fa-eye"></i></button></td>
+</tr>
+<tr>
+<td>Jun 20, 2026 - 8:30 AM</td>
+<td>Dr. Maria Lopez</td>
+<td>Rehabilitation</td>
+<td>Therapy</td>
+<td><span class="dash-badge dash-badge-success">Completed</span></td>
+<td><button class="dash-btn-sm" title="View Details"><i class="fas fa-eye"></i></button></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

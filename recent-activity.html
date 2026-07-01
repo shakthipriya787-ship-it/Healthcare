@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recent Activity | Stackly</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="dashboard-body">
+<div class="dash-wrapper">
+<aside class="dash-sidebar" id="dashSidebar">
+<div class="dash-sidebar-header">
+<a class="logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Close dashboard menu" class="dash-sidebar-close" id="sidebarClose">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<nav class="dash-sidebar-nav">
+<ul>
+<li><a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+<li><a href="appointments.html"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+<li><a class="active" href="recent-activity.html"><i class="fas fa-file-medical"></i> Recent Activity</a></li>
+<li><a href="my-doctors.html"><i class="fas fa-prescription-bottle"></i> My Doctors</a></li>
+<li><a href="health-metrics.html"><i class="fas fa-user-circle"></i> Health Metrics</a></li>
+</ul>
+</nav>
+<div class="dash-sidebar-footer">
+<a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</div>
+</aside>
+<div class="dash-overlay" id="dashOverlay"></div>
+<div class="dash-main">
+<nav class="navbar dashboard-navbar">
+<div class="container dashboard-nav-container">
+<a class="dash-nav-logo" href="index.html">
+<img alt="Stackly Logo" src="images/stackly logo.webp"/>
+</a>
+<button aria-label="Open dashboard menu" class="dash-toggle" id="sidebarToggle">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+<section class="dash-section">
+<div class="container">
+<div class="dash-welcome">
+<div>
+<h1>Recent Activity</h1>
+<p>Your latest healthcare activity timeline</p>
+</div>
+</div>
+<div class="dash-stats">
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-file-medical"></i>
+</div>
+<div>
+<h3>24</h3>
+<p>Records Updated</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-calendar-check"></i>
+</div>
+<div>
+<h3>8</h3>
+<p>Appointments</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-prescription"></i>
+</div>
+<div>
+<h3>6</h3>
+<p>Prescriptions</p>
+</div>
+</div>
+<div class="dash-stat-card">
+<div class="dash-stat-icon" style="background:rgba(111,66,193,0.1);color:#6f42c1;">
+<i class="fas fa-vial"></i>
+</div>
+<div>
+<h3>5</h3>
+<p>Lab Results</p>
+</div>
+</div>
+</div>
+<div class="dash-grid" style="grid-template-columns:1fr;">
+<div class="dash-card">
+<div class="dash-card-header">
+<h3><i class="fas fa-clock"></i> Activity Timeline</h3>
+</div>
+<div class="dash-activity">
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-file-medical"></i>
+</div>
+<div>
+<p>Medical record updated — <strong>Annual Checkup</strong></p>
+<span>2 hours ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-calendar-check"></i>
+</div>
+<div>
+<p>Appointment confirmed with <strong>Dr. Sarah Chen</strong></p>
+<span>Yesterday</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-prescription"></i>
+</div>
+<div>
+<p>Prescription refilled — <strong>Metformin 500mg</strong></p>
+<span>3 days ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(111,66,193,0.1);color:#6f42c1;">
+<i class="fas fa-vial"></i>
+</div>
+<div>
+<p>Lab results available — <strong>Blood Panel</strong></p>
+<span>1 week ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(0,188,212,0.1);color:var(--accent);">
+<i class="fas fa-user-md"></i>
+</div>
+<div>
+<p>New doctor assigned — <strong>Dr. Robert Kim</strong> (Cardiology)</p>
+<span>2 weeks ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(255,193,7,0.1);color:#ffc107;">
+<i class="fas fa-syringe"></i>
+</div>
+<div>
+<p>Vaccination record added — <strong>Influenza Shot</strong></p>
+<span>3 weeks ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(40,167,69,0.1);color:#28a745;">
+<i class="fas fa-heartbeat"></i>
+</div>
+<div>
+<p>Health metrics updated — <strong>Blood Pressure</strong></p>
+<span>1 month ago</span>
+</div>
+</div>
+<div class="dash-activity-item">
+<div class="dash-activity-icon" style="background:rgba(111,66,193,0.1);color:#6f42c1;">
+<i class="fas fa-file-invoice"></i>
+</div>
+<div>
+<p>Insurance claim processed — <strong>Claim #4821</strong></p>
+<span>1 month ago</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

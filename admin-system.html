@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Overview | Admin - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dash-wrapper">
+  <aside class="dash-sidebar" id="dashSidebar">
+    <div class="dash-sidebar-header">
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Stackly Logo">
+      </a>
+      <button class="dash-sidebar-close" id="sidebarClose" aria-label="Close dashboard menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <nav class="dash-sidebar-nav">
+      <ul>
+        <li><a href="admin-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+        <li><a href="admin-users.html"><i class="fas fa-users-cog"></i> Users</a></li>
+        <li><a href="admin-system.html" class="active"><i class="fas fa-chart-pie"></i> System Overview</a></li>
+        <li><a href="admin-activity.html"><i class="fas fa-chart-bar"></i> Recent Activity</a></li>
+        <li><a href="admin-actions.html"><i class="fas fa-cog"></i> Quick Actions</a></li>
+      </ul>
+    </nav>
+    <div class="dash-sidebar-footer">
+      <a href="login.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+  </aside>
+
+  <div class="dash-overlay" id="dashOverlay"></div>
+
+  <div class="dash-main">
+    <nav class="navbar dashboard-navbar">
+      <div class="container dashboard-nav-container">
+        <a href="index.html" class="dash-nav-logo">
+          <img src="images/stackly logo.webp" alt="Stackly Logo">
+        </a>
+        <button class="dash-toggle" id="sidebarToggle" aria-label="Open dashboard menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <section class="dash-section">
+      <div class="container">
+        <div class="dash-welcome">
+          <div>
+            <h1>System Overview</h1>
+            <p>Monitor server health, performance, and infrastructure metrics</p>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-card dash-card-lg">
+            <div class="dash-card-header">
+              <h3><i class="fas fa-server"></i> Server Performance</h3>
+            </div>
+            <div class="dash-system-info">
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>Server Uptime</span>
+                  <strong>99.9%</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:99.9%;background:#28a745;"></div>
+                </div>
+              </div>
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>Database Load</span>
+                  <strong>42%</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:42%;background:var(--accent);"></div>
+                </div>
+              </div>
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>Storage Used</span>
+                  <strong>68%</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:68%;background:#ffc107;"></div>
+                </div>
+              </div>
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>API Response Time</span>
+                  <strong>124ms</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:95%;background:#6f42c1;"></div>
+                </div>
+              </div>
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>Memory Usage</span>
+                  <strong>3.2 / 8 GB</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:40%;background:var(--accent);"></div>
+                </div>
+              </div>
+              <div class="dash-system-item">
+                <div class="dash-system-label">
+                  <span>CPU Load</span>
+                  <strong>23%</strong>
+                </div>
+                <div class="dash-metric-bar">
+                  <div class="dash-metric-fill" style="width:23%;background:#28a745;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3><i class="fas fa-info-circle"></i> System Info</h3>
+            </div>
+            <div class="dash-system-info">
+              <div class="dash-system-item" style="border:none;padding:8px 0;">
+                <div class="dash-system-label" style="flex-direction:column;align-items:flex-start;gap:4px;">
+                  <span>Platform</span>
+                  <strong>Stackly v3.2.1</strong>
+                </div>
+              </div>
+              <div class="dash-system-item" style="border:none;padding:8px 0;">
+                <div class="dash-system-label" style="flex-direction:column;align-items:flex-start;gap:4px;">
+                  <span>Last Updated</span>
+                  <strong>June 28, 2026</strong>
+                </div>
+              </div>
+              <div class="dash-system-item" style="border:none;padding:8px 0;">
+                <div class="dash-system-label" style="flex-direction:column;align-items:flex-start;gap:4px;">
+                  <span>Environment</span>
+                  <strong>Production</strong>
+                </div>
+              </div>
+              <div class="dash-system-item" style="border:none;padding:8px 0;">
+                <div class="dash-system-label" style="flex-direction:column;align-items:flex-start;gap:4px;">
+                  <span>Database</span>
+                  <strong>PostgreSQL 15.4</strong>
+                </div>
+              </div>
+              <div class="dash-system-item" style="border:none;padding:8px 0;">
+                <div class="dash-system-label" style="flex-direction:column;align-items:flex-start;gap:4px;">
+                  <span>Active Connections</span>
+                  <strong>847</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
